@@ -1,19 +1,36 @@
-<div align="center">
-  <h1> Hi, I'm Mahendra Yadav 👋</h1>
-  <h2>🚀 A Data Enthusiast!</h2>
-  <p>“Data are just summaries of thousands of stories — tell a few of those stories to help make the data meaningful.”<br>~ Dan Heath</p>
-</div>
+# Mahendra Yadav Vavitikalva
 
----
+**AI Engineer | GenAI & RAG Systems | Production ML & Data Platforms | Azure · AWS**
 
-🌟 **About Me**
-- 🎯 Passionate about Data Science, ML, and AI.
-- 🧠 Currently exploring Generative AI and RAG applications.
-- 📊 Love turning data into stories that drive decisions.
+Based in Dallas, Texas. I build AI systems that move from prototype to production — retrieval-augmented generation, real-time ML serving, and the data platforms underneath them.
 
----
+## What I Build
 
-📫 **Connect with me:**[
-- [LinkedIn](https://www.linkedin.com/in/YOUR-LINK)](https://www.linkedin.com/in/mahendra-yadav-v)
-- [[Portfolio](https://YOUR-PORTFOLIO.com)](https://github.com/Mahendrayadav-boop)
-- [Email](mailto:vavitimahendra@gmail.com)
+- **GenAI & RAG systems** — document intelligence, semantic search, and question answering over enterprise content
+- **Production ML** — forecasting, risk scoring, and pricing models served through APIs, including demand forecasting across 8,000+ locations and sub-50ms fraud serving
+- **Data platforms** — pipelines, data quality monitoring, and cloud data engineering on Azure and AWS
+
+## Core Stack
+
+Python · SQL · LangChain · OpenAI / Hugging Face · FAISS / ChromaDB / Pinecone · FastAPI · scikit-learn · PySpark · Snowflake · Databricks · Azure · AWS · Docker
+
+## Featured Projects
+
+- **[RAG Semantic Search Engine](https://github.com/Mahendrayadav-boop/rag-semantic-search-engine)** — End-to-end Retrieval-Augmented Generation pipeline for semantic search and question answering over custom documents.
+- **[Real-Time Marketing Optimizer](https://github.com/Mahendrayadav-boop/realtime-marketing-optimizer)** — NLP and real-time data streaming to optimize marketing campaign performance.
+- **[Financial Risk Prediction](https://github.com/Mahendrayadav-boop/risk-prediction-ml)** — Machine learning engine for financial risk scoring.
+- **[AI Pricing Assistant](https://github.com/Mahendrayadav-boop/ai-pricing-assistant)** — AI-powered chatbot for predicting optimal product pricing, sales volume, and revenue.
+- **[Demand Forecasting](https://github.com/Mahendrayadav-boop/demand-forecasting)** — Machine learning project to predict product demand from historical data.
+- **[Data Quality Hub](https://github.com/Mahendrayadav-boop/DATA_QUALITY_HUB)** — Full-stack data quality monitoring platform with React, TypeScript, FastAPI, and SQLAlchemy.
+
+## Certifications
+
+- Microsoft Azure AI
+- Snowflake AI
+- Databricks AI
+
+## Contact
+
+- Email: [vavitimahendra9@gmail.com](mailto:vavitimahendra9@gmail.com)
+- LinkedIn: [linkedin.com/in/mahendra-yadav-v](https://www.linkedin.com/in/mahendra-yadav-v)
+- Website: [mahendra-yadav-ai.netlify.app](https://mahendra-yadav-ai.netlify.app)
