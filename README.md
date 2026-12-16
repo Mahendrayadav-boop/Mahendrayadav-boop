@@ -16,6 +16,10 @@ Python · SQL · LangChain · OpenAI / Hugging Face · FAISS / ChromaDB / Pineco
 
 ## Featured Projects
 
+- **[Agentic RAG Assistant](https://github.com/Mahendrayadav-boop/agentic-rag-assistant)** — Agentic RAG assistant with citation-grounded answers, abstention guardrail, and clean architecture.
+- **[AI Agent Orchestrator](https://github.com/Mahendrayadav-boop/ai-agent-orchestrator)** — AI agent orchestrator with a plan-act-observe loop, tool registry, memory, guardrails, and clean architecture.
+- **[Multi-Agent Workflow Engine](https://github.com/Mahendrayadav-boop/multi-agent-workflow-engine)** — Multi-agent workflow engine with planner/researcher/writer/reviewer roles, evals, and human-in-the-loop.
+- **[Clean Architecture AI Service](https://github.com/Mahendrayadav-boop/clean-architecture-ai-service)** — Clean architecture AI service with hexagonal FastAPI, provider-agnostic LLM, and PII redaction.
 - **[RAG Semantic Search Engine](https://github.com/Mahendrayadav-boop/rag-semantic-search-engine)** — End-to-end Retrieval-Augmented Generation pipeline for semantic search and question answering over custom documents.
 - **[Real-Time Marketing Optimizer](https://github.com/Mahendrayadav-boop/realtime-marketing-optimizer)** — NLP and real-time data streaming to optimize marketing campaign performance.
 - **[Financial Risk Prediction](https://github.com/Mahendrayadav-boop/risk-prediction-ml)** — Machine learning engine for financial risk scoring.
